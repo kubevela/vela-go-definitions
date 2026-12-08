@@ -20,4 +20,4 @@ contributors need most.
 - **Security:** report vulnerabilities privately as [SECURITY.md](./SECURITY.md)
   describes, never in a public issue.
 - **Releases:** see [Releases](https://github.com/kubevela/community/blob/main/GOVERNANCE.md#releases).
-  Definitions are consumed through `vela def apply-module`; there is no separate release process yet.
+  Definitions are consumed through `vela def apply-module`, and versions come from git tags (see `module.yaml`); none have been published yet.
